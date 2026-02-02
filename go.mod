@@ -1,0 +1,2 @@
+module client_alb_go_prometheus_grafana_rds
+go 1.18
